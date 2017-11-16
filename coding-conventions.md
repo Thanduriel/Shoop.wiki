@@ -10,11 +10,11 @@
 		class SomeClass
 		{
 		public:
-			void SetData(int _data);
-			int GetData() const { return m_data; }
+			void SetData(int _someData);
+			int GetData() const { return m_someData; }
 			float PublicMethod();
 		private:
-			int m_data;
+			int m_someData;
 			bool PrivateMethod();
 		};
 
