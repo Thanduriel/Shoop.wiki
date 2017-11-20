@@ -14,8 +14,8 @@
 			int GetData() const { return m_someData; }
 			float PublicMethod();
 		private:
-			int m_someData;
 			bool PrivateMethod();
+			int m_someData;
 		};
 
 		enum Thing
