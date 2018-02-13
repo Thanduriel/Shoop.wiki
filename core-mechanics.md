@@ -39,10 +39,10 @@ Manuelle Balance Steuerung:
 ## Ideen:
 * Sprung entsprechend der Schafachse
 * Sprung braucht eine Weile um aufgebaut zu sein
-  * linear
-  * regressives Wachstum (damit Achse mit Aufladung übereinstimmt)
-** Aufladebalken als Darstellung
-** Indikator am Schaf als Darstellung
-** Dampfend
-** brennend
-** Sprungzwang ne Weile nach Aufladung
+ * linear
+ * regressives Wachstum (damit Achse mit Aufladung übereinstimmt)
+ * Aufladebalken als Darstellung
+ * Indikator am Schaf als Darstellung
+ * Dampfend
+ * brennend
+ * Sprungzwang ne Weile nach Aufladung
